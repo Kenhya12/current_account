@@ -47,3 +47,52 @@ Cuenta corriente: posee un atributo de sobregiro, el cual se inicializa en cero.
     Repositorio de Github
     Captura de pantalla del diagrama de clase o enlace público al archivo de diagrams.net
     Captura de pantalla de la sección testing de VSCode que muestre que se ha complido con la cobertura de tests
+
+![Vista previa](image/Captura de pantalla.png)
+
+    ```classDiagram
+direction TB
+    class AccountModel {
+	    - balance: float
+	    - numberOfDeposits: int = 0
+	    - numberOfWithdrawals: int = 0
+	    - annualRate: float
+	    - monthlyCommission: float = 0
+	    + AccountModel(initialBalance: float, annualRate: float)
+	    ++ deposit(ammount: float) : void
+	    ++ withdraw(amount: float) : void
+	    + calculateMonthlyInterest() : void
+	    + monthlyStatement() : void
+	    + print() : String
+	    +getBalance() : float
+    }
+
+    class Fish {
+	    -active: boolean
+	    + SavingsAccountModel(initialBalance: float, annualRate: float)
+	    + deposit(amount: float) : void
+	    + withdraw(amount: float) : void
+	    + monthlyStatement() : void
+	    + print() : String
+	    + isActive() : boolean
+    }
+
+    class Zebra {
+	    - overdraft: float = 0
+	    + CurrentAccountModel(initialBalance: float, annualRate: float)
+	    + deposit(amount: float) : void
+	    + withdraw(amount: float) : void
+	    + monthlyStatement() : void
+	    + print() : String
+	    + getOverdraft() : float
+	    - validatePositiveAmount(amount: float, action: String) : void
+	    - reduceOverdraft(amount: float) : float
+    }
+
+	<<SavingsAccountModel>> Fish
+	<<CurrentAccountModel>> Zebra
+
+    AccountModel <|-- Fish
+    AccountModel <|-- Zebra
+
+```
