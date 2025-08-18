@@ -1,8 +1,10 @@
-package com.currentaccount.model;
+package com.current_account.model;
 
 import static org.junit.jupiter.api.Assertions.*;
 
 import org.junit.jupiter.api.Test;
+
+import com.current_account.model.AccountModel;
 
 public class CurrentAccountModelTest {
 

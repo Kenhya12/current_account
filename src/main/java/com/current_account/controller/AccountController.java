@@ -1,7 +1,7 @@
-package com.currentaccount.controller;
+package com.current_account.controller;
 
-import com.currentaccount.model.AccountModel;
-import com.currentaccount.view.AccountView;
+import com.current_account.model.AccountModel;
+import com.current_account.view.AccountView;
 
 public class AccountController {
   private AccountModel account;

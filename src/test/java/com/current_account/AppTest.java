@@ -1,4 +1,4 @@
-package com.currentaccount;
+package com.current_account;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 

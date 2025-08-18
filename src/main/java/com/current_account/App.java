@@ -1,8 +1,8 @@
-package com.currentaccount;
+package com.current_account;
 
-import com.currentaccount.controller.AccountController;
-import com.currentaccount.model.AccountModel;
-import com.currentaccount.view.AccountView;
+import com.current_account.controller.AccountController;
+import com.current_account.model.AccountModel;
+import com.current_account.view.AccountView;
 
 public class App {
   public static void main(String[] args) {

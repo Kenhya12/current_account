@@ -1,4 +1,4 @@
-package com.currentaccount.model;
+package com.current_account.model;
 
 // Clase base para cuentas bancarias (Modelo en MVC)
 public class AccountModel {

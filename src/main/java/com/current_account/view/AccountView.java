@@ -1,6 +1,6 @@
-package com.currentaccount.view;
+package com.current_account.view;
 
-import com.currentaccount.model.AccountModel;
+import com.current_account.model.AccountModel;
 
 public class AccountView {
   public void showAccount(AccountModel account) {
