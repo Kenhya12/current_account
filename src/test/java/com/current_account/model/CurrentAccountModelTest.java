@@ -54,9 +54,9 @@ public class CurrentAccountModelTest {
     account.deposit(1000f);
     account.withdraw(1500f); // Saldo = 500, Sobregiro = 0
     String expected = "Saldo: $1500.0\n" +
-                     "Comisión mensual: $0.0\n" +
-                     "Número de transacciones: 2\n" +
-                     "Sobregiro: $0.0";
+        "Comisión mensual: $0.0\n" +
+        "Número de transacciones: 2\n" +
+        "Sobregiro: $0.0";
     assertEquals(expected, account.print(), "El método print debe retornar los valores correctos");
   }
 
@@ -79,9 +79,9 @@ public class CurrentAccountModelTest {
     account.withdraw(10000f); // Saldo = 0, Sobregiro = 5000
     account.deposit(6000f); // Sobregiro = 0, Saldo = 1000
     String expected = "Saldo: $1000.0\n" +
-                     "Comisión mensual: $0.0\n" +
-                     "Número de transacciones: 2\n" +
-                     "Sobregiro: $0.0";
+        "Comisión mensual: $0.0\n" +
+        "Número de transacciones: 2\n" +
+        "Sobregiro: $0.0";
     assertEquals(1000f, account.getBalance(), 0.001f, "El saldo debe ser 1000");
     assertEquals(0f, account.getOverdraft(), 0.001f, "El sobregiro debe ser 0");
     assertEquals(expected, account.print(), "El método print debe retornar los valores correctos");

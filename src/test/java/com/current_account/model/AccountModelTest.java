@@ -18,19 +18,6 @@ public class AccountModelTest {
     assertEquals(0f, account.monthlyCommission, 0.001f);
   }
 
-  /*@Test
-  public void testPrintReturnsCorrectValues() {
-    // Prueba que print retorna los valores correctos
-    AccountModel account = new AccountModel(10000f, 10f);
-    String expected =
-        "Saldo: $10000.0\n"
-            + "Número de consignaciones: 0\n"
-            + "Número de retiros: 0\n"
-            + "Tasa anual: 10.0%\n"
-            + "Comisión mensual: $0.0";
-    assertEquals(expected, account.print());
-  } */
-
   @Test
   public void testConstructorWithNegativeValuesThrowsException() {
     // Verifica que el constructor lance excepciones para valores negativos
@@ -125,10 +112,10 @@ public class AccountModelTest {
     // Verifica que print retorna los valores correctos
     AccountModel account = new AccountModel(10000f, 10f);
     String expected = "Saldo: $10000.0\n" +
-                      "Número de consignaciones: 0\n" +
-                      "Número de retiros: 0\n" +
-                      "Tasa anual: 10.0%\n" +
-                      "Comisión mensual: $0.0";
+        "Número de consignaciones: 0\n" +
+        "Número de retiros: 0\n" +
+        "Tasa anual: 10.0%\n" +
+        "Comisión mensual: $0.0";
     assertEquals(expected, account.print(), "El método print debe retornar los valores correctos");
   }
 
@@ -145,4 +132,3 @@ public class AccountModelTest {
     assertEquals(1, account.numberOfWithdrawals, "Debe haber 1 retiro");
   }
 }
-
