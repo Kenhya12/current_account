@@ -12,7 +12,7 @@ public class App {
     AccountView view = new AccountView();
     // Crear Controlador
     AccountController controller = new AccountController(account, view);
-    // Mostrar detalles
+    // Mostrar detalles iniciales
     controller.showAccountDetails();
     // Consignar $1000
     controller.deposit(1000f);
